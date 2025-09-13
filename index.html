@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Campus Information System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Intelligent Campus Information System</h1>
+        <nav>
+            <button id="home-btn">Home</button>
+            <button id="schedules-btn">Academic Schedules</button>
+            <button id="facilities-btn">Facility Timings</button>
+            <button id="events-btn">Campus Events</button>
+            <button id="chatbot-btn">Chatbot</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home-section" class="active">
+            <h2>Welcome to Campus Info</h2>
+            <p>Use the navigation or chatbot to get information about academic schedules, facilities, events, and more.</p>
+        </section>
+
+        <section id="schedules-section">
+            <h2>Academic Schedules</h2>
+            <div id="schedules-content"></div>
+        </section>
+
+        <section id="facilities-section">
+            <h2>Facility Timings</h2>
+            <div id="facilities-content"></div>
+        </section>
+
+        <section id="events-section">
+            <h2>Campus Events</h2>
+            <div id="events-content"></div>
+        </section>
+
+        <section id="chatbot-section">
+            <h2>Campus Chatbot</h2>
+            <div id="chat-container">
+                <div id="chat-messages"></div>
+                <input type="text" id="chat-input" placeholder="Ask me about campus info...">
+                <button id="send-btn">Send</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
